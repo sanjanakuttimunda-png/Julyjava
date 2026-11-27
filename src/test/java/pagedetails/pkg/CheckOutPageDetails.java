@@ -32,6 +32,7 @@ public class CheckOutPageDetails {
 	    }
 
 	    public void enterDetails(String fname, String lname, String zip) {
+			driver.manage.timeout.implicitwait(Duration.ofseconds(10));
 	        firstName.sendKeys(fname);
 	        lastName.sendKeys(lname);
 	        zipCode.sendKeys(zip);
